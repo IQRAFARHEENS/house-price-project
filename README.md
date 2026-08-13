@@ -214,7 +214,7 @@ B.E. Artificial Intelligence & Machine Learning
 Dr. T. Thimmaiah Institute of Technology
 
 * GitHub: https://github.com/IQRAFARHEENS
-* LinkedIn: *(Add your LinkedIn URL)*
+* LinkedIn: www.linkedin.com/in/iqrafarheens
 * Email: [iqrafarheen675@gmail.com](mailto:iqrafarheen675@gmail.com)
 
 ---
