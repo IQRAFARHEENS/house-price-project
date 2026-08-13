@@ -2,8 +2,8 @@
 
 An end-to-end **Machine Learning and Explainable AI project** that predicts residential property prices in Bangalore using property attributes such as location, area, BHK, bathrooms, balcony, age, and metro accessibility.
 
-🔗 **Live Demo:** *(Add your Streamlit link after deployment)*
-🔗 **GitHub Repository:** *(Your GitHub repo link)*
+🔗 **Live Demo:** https://house-price-project-f6ysvszytudplo5dhcosub.streamlit.app/
+🔗 **GitHub Repository:** https://github.com/IQRAFARHEENS/house-price-project
 
 ---
 
